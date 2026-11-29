@@ -1,0 +1,59 @@
+{
+  "_disclaimer": "These legal weights are ILLUSTRATIVE starting points derived from the research paper methodology. They do NOT constitute legal advice or compliance determinations. Review and update when applicable laws change.",
+  "_version": "1.0",
+  "jurisdiction_weights": {
+    "India": {
+      "legal_framework": "Digital Personal Data Protection Act 2023 / DPDP Rules 2025",
+      "Data Collection": 0.90,
+      "Data Sharing with Third Parties": 0.85,
+      "Data Retention": 0.80,
+      "Children and Age": 0.80,
+      "Arbitration and Jurisdiction": 0.70,
+      "Liability Limitation": 0.60,
+      "Account Termination": 0.55,
+      "Unilateral Change of Terms": 0.65,
+      "Content License": 0.50,
+      "Auto-renewal and Fees": 0.45
+    },
+    "European Union": {
+      "legal_framework": "General Data Protection Regulation (GDPR) 2016/679",
+      "Data Collection": 0.95,
+      "Data Sharing with Third Parties": 0.95,
+      "Data Retention": 0.90,
+      "Children and Age": 0.85,
+      "Arbitration and Jurisdiction": 0.75,
+      "Liability Limitation": 0.70,
+      "Account Termination": 0.60,
+      "Unilateral Change of Terms": 0.75,
+      "Content License": 0.60,
+      "Auto-renewal and Fees": 0.55
+    },
+    "United States": {
+      "legal_framework": "COPPA 1998 (amended 2013) for children's data",
+      "Children and Age": 0.95,
+      "Data Collection": 0.70,
+      "Data Sharing with Third Parties": 0.65,
+      "Data Retention": 0.55,
+      "Arbitration and Jurisdiction": 0.80,
+      "Liability Limitation": 0.75,
+      "Account Termination": 0.50,
+      "Unilateral Change of Terms": 0.60,
+      "Content License": 0.55,
+      "Auto-renewal and Fees": 0.50
+    }
+  },
+  "severity_priors": {
+    "_source": "Research paper Table 1 - Initial illustrative values",
+    "Arbitration and Jurisdiction": 0.90,
+    "Liability Limitation": 0.85,
+    "Children and Age": 0.85,
+    "Data Sharing with Third Parties": 0.80,
+    "Unilateral Change of Terms": 0.75,
+    "Auto-renewal and Fees": 0.70,
+    "Content License": 0.60,
+    "Account Termination": 0.60,
+    "Data Retention": 0.55,
+    "Data Collection": 0.50,
+    "Other": 0.10
+  }
+}

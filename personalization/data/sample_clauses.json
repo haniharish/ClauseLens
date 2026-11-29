@@ -1,0 +1,52 @@
+[
+  {
+    "clause_id": 101,
+    "category": "Data Collection",
+    "original_text": "We collect personal information including your name, email address, browsing history, device identifiers, and location data when you use our services.",
+    "summary": "The service collects extensive personal data including identifiers and location.",
+    "embedding": [],
+    "_note": "ILLUSTRATIVE - actual embeddings supplied by Member 4"
+  },
+  {
+    "clause_id": 102,
+    "category": "Data Sharing with Third Parties",
+    "original_text": "The company may share personal information with third-party advertising partners, analytics providers, and business affiliates for marketing and service improvement purposes.",
+    "summary": "Personal data may be shared with advertisers and analytics companies.",
+    "embedding": []
+  },
+  {
+    "clause_id": 103,
+    "category": "Children and Age",
+    "original_text": "Our service may collect personal information from users who are children under 13. Parents or guardians must provide verifiable consent before a child may use the service.",
+    "summary": "Service collects children's data with parental consent requirement.",
+    "embedding": []
+  },
+  {
+    "clause_id": 104,
+    "category": "Arbitration and Jurisdiction",
+    "original_text": "Any disputes arising from these Terms shall be resolved through binding arbitration under the rules of the American Arbitration Association, seated in Delaware, USA.",
+    "summary": "Disputes resolved by binding US arbitration; waives right to class action.",
+    "embedding": []
+  },
+  {
+    "clause_id": 105,
+    "category": "Data Retention",
+    "original_text": "We retain your personal data for as long as your account is active and for a period of five years thereafter, or as required by applicable law.",
+    "summary": "Data retained for the duration of account plus 5 years.",
+    "embedding": []
+  },
+  {
+    "clause_id": 106,
+    "category": "Auto-renewal and Fees",
+    "original_text": "Your subscription will automatically renew at the end of each billing cycle. You authorise us to charge your payment method on file without further notice.",
+    "summary": "Subscription auto-renews with automatic charge; cancellation required to stop.",
+    "embedding": []
+  },
+  {
+    "clause_id": 107,
+    "category": "Account Termination",
+    "original_text": "We reserve the right to suspend or permanently terminate your account at our sole discretion, with or without notice, for any violation of these Terms.",
+    "summary": "Company can terminate accounts at any time without notice.",
+    "embedding": []
+  }
+]

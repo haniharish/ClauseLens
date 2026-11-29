@@ -1,0 +1,23 @@
+[
+  {
+    "user_id": 1,
+    "age_group": "18-64",
+    "intended_use": ["Student", "Personal"],
+    "jurisdiction": "India",
+    "_note": "Persona A - College student in India"
+  },
+  {
+    "user_id": 2,
+    "age_group": "18-64",
+    "intended_use": ["Parent of Minor"],
+    "jurisdiction": "United States",
+    "_note": "Persona B - Parent in USA"
+  },
+  {
+    "user_id": 3,
+    "age_group": "18-64",
+    "intended_use": ["Freelancer"],
+    "jurisdiction": "European Union",
+    "_note": "Persona C - Freelancer in EU"
+  }
+]
